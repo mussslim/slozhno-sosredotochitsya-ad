@@ -1,3 +1,4 @@
+/* Глобальные стили для проекта, их можно дополнять и менять по желанию */
 
 *,
 *::before,
@@ -5,41 +6,37 @@
   box-sizing: border-box;
 }
 
-html {
-  min-width: 320px;
-  scroll-behavior: smooth;
-}
-
 body {
-  margin: 0;
-  font-family: var(--main-font, monospace);
-  font-weight: var(--font-weight, 400);
-  background-color: var(--background-color);
-  color: var(--text-color);
+  min-inline-size: 320px;
+  max-inline-size: 1440px;
+  margin: 0 auto;
 }
 
 h1,
 h2,
 h3,
-p,
+h4,
+h5,
+h6,
+p {
+  margin: 0;
+}
+
 ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+picture {
   margin: 0;
   padding: 0;
 }
 
-ul {
-  list-style: none;
-}
-
+button,
 a {
-  color: inherit;
-}
-
-button {
-  font: inherit;
-}
-
-img {
-  display: block;
-  max-width: 100%;
+  color: currentColor;
+  font-family: inherit;
+  font-size: inherit;
+  line-height: inherit;
 }
