@@ -1,15 +1,15 @@
-
-:root {
+:root,
+:root.theme-dark {
   color-scheme: dark;
-  --background-color: #000028;
+  --page-background: #000028;
+  --page-image: url('../images/cover-image-dark.png');
   --text-color: #f1b2ce;
   --accent-color: #ff0070;
-  --title-color: #db00ff;
-  --main-color: #000028;
-  --decorated-zone-color: #ff0070;
-  --cover-image: url('../images/cover-image-dark.png');
-}
-
-html.theme-dark {
-  color-scheme: dark;
+  --heading-color: #ff0070;
+  --menu-color: #ff0070;
+  --menu-hover-color: rgb(255 0 112 / 0.4);
+  --decor-text-color: #000028;
+  --cover-title-color: #db00ff;
+  --cover-shadow-color: #ff0070;
+  --rec-display: flex;
 }
