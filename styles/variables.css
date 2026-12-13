@@ -1,21 +1,15 @@
-
 :root {
-  /* Шрифты */
-  --main-font: 'IBM Plex Mono', monospace;
-  --accent-font: 'IBM Plex Mono', monospace;
+  --font-main: 'IBM Plex mono', monospace;
+  --page-padding: 10px;
+  --section-spacing: 50px;
+  --cover-min-height: 668px;
+  --cover-title-size: clamp(6.125rem, 30.94vw, 7.25rem);
+}
 
-  /* Начертания */
-  --font-weight: 400;
-  --font-weight-bold: 700;
-
-  /* Основные цвета тёмной темы */
-  --background-color: #000028;
-  --text-color: #f1b2ce;
-  --accent-color: #ff0070;
-  --title-color: #db00ff;
-  --main-color: #000028;
-  --decorated-zone-color: #ff0070;
-
-  /* Фоновое изображение */
-  --cover-image: url('../images/cover-image-dark.png');
+@media (width >= 768px) {
+  :root {
+    --page-padding: 20px;
+    --section-spacing: 80px;
+    --cover-title-size: clamp(7.5rem, calc(0.5625rem + 14.453125vw), 9.8125rem);
+  }
 }
